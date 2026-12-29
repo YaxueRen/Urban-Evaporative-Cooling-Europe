@@ -1,0 +1,6 @@
+﻿Metric,A → B (ET 10 → 20) — ρ,A → B (ET 10 → 20) — Median Δ,A → B (ET 10 → 20) — Median |Δ|,B → C (DEM 10 → 20) — ρ,B → C (DEM 10 → 20) — Median Δ,B → C (DEM 10 → 20) — Median |Δ|
+Cooling strength,0.996,0.0005,0.0244,0.999,-0.0012,0.0048
+Cooling peak position,0.762,0.0050,0.0302,0.976,0.0000,0.0000
+Cooling persistence,0.980,-0.0087,0.0234,0.998,-0.0003,0.0036
+Terminal sensitivity,0.895,-0.0141,0.0769,0.998,0.0000,0.0045
+PAM ARI (n = 752),0.578,0.578,0.578,0.960,0.960,0.960

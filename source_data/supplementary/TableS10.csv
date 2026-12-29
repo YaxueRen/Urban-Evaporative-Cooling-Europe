@@ -1,0 +1,6 @@
+﻿Diagnostic,PAM,K-means,Ward
+Mean silhouette (Manhattan),0.318,0.307,0.283
+Mean silhouette (Euclidean),0.268,0.273,0.243
+"Negative silhouette (Manhattan, %)",3.32,5.59,11.30
+Median subsampling ARI,0.941,0.961,0.561
+Fifth-percentile subsampling ARI,0.825,0.871,0.314
