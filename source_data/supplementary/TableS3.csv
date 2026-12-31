@@ -1,7 +1,0 @@
-﻿Diagnostic,ET,ET + IMD + DEM,ET + IMD + DEM + NDVI
-Number of cities,778,778,778
-Mean R²,0.783,0.827,0.831
-Median R²,0.818,0.862,0.865
-Median RMSE (°C),1.545,1.353,1.344
-Median MAE (°C),1.212,1.053,1.047
-R² ≥ 0.5 (%),93.96,96.40,97.04
